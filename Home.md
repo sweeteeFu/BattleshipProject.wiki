@@ -1,5 +1,5 @@
 **Team and Title details**
-![](Team.png)
+![](wiki/Team.png)
 
 ***
 
