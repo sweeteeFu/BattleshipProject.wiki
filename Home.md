@@ -1,4 +1,5 @@
 **Team and Title details**
+![](Team.png)
 
 ***
 
